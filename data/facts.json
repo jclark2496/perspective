@@ -1,0 +1,69 @@
+{
+  "_note": "Vetted facts. The only problem-specific statistics the narration may use. Each was checked against its source URL on the date shown. Add facts only after checking the source yourself. 'country' limits a fact to people located there (ISO 3166-1 alpha-2); omit for global facts.",
+  "facts": [
+    {
+      "id": "us_np_licensed",
+      "tags": [
+        "nurse practitioner",
+        "np boards",
+        "np exam",
+        "fnp",
+        "aanp",
+        "ancc",
+        "boards",
+        "nursing"
+      ],
+      "text": "There are more than 461,000 nurse practitioners licensed in the U.S.",
+      "say": [
+        "more than 461,000",
+        "over 461,000"
+      ],
+      "source": "https://npweek.aanp.org/facts-about-nps",
+      "publisher": "American Association of Nurse Practitioners (AANP), 2025 licensure count",
+      "verified": "2026-10-22",
+      "country": "US"
+    },
+    {
+      "id": "us_np_education",
+      "tags": [
+        "nurse practitioner",
+        "np boards",
+        "np exam",
+        "fnp",
+        "boards",
+        "nursing"
+      ],
+      "text": "Nurse practitioners typically complete at least 6+ years of undergraduate and graduate academic and clinical education.",
+      "say": [
+        "6 years",
+        "six years"
+      ],
+      "source": "https://npweek.aanp.org/facts-about-nps",
+      "publisher": "American Association of Nurse Practitioners (AANP)",
+      "verified": "2026-10-22",
+      "country": "US"
+    },
+    {
+      "id": "us_divorces_2023",
+      "tags": [
+        "divorce",
+        "divorced",
+        "separation",
+        "separated",
+        "split up",
+        "marriage ended"
+      ],
+      "text": "672,502 divorces were recorded in the U.S. in 2023 (provisional; 45 reporting states and D.C.). Some states do not report, so the true total is higher.",
+      "say": [
+        "672,502",
+        "more than 670,000",
+        "over 670,000",
+        "hundreds of thousands"
+      ],
+      "source": "https://www.cdc.gov/nchs/fastats/marriage-divorce.htm",
+      "publisher": "CDC / National Center for Health Statistics, FastStats (provisional 2023)",
+      "verified": "2026-10-22",
+      "country": "US"
+    }
+  ]
+}

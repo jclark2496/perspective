@@ -1,0 +1,14 @@
+{
+  "name": "perspective",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Everything looks bigger up close. A quiet zoom out from your city to the universe and back.",
+  "main": "server.js",
+  "type": "commonjs",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "license": "MIT"
+}

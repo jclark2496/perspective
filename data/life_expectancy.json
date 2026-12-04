@@ -1,0 +1,1124 @@
+{
+"_source": "WHO Global Health Observatory, indicator WHOSIS_000001 (Life expectancy at birth, years), by sex, 2023 estimates",
+"source_url": "https://www.who.int/data/gho/data/indicators/indicator-details/GHO/life-expectancy-at-birth-(years)",
+"api_url": "https://ghoapi.azureedge.net/api/WHOSIS_000001?$filter=TimeDim eq 2023",
+"year": 2023,
+"retrieved": "2026-10-22",
+"global": {
+"name": "World",
+"female": 76.1,
+"male": 70.6
+},
+"countries": {
+"AE": {
+"iso3": "ARE",
+"name": "United Arab Emirates",
+"female": 83.7,
+"male": 82.2
+},
+"AF": {
+"iso3": "AFG",
+"name": "Afghanistan",
+"female": 64.7,
+"male": 64.4
+},
+"AG": {
+"iso3": "ATG",
+"name": "Antigua and Barbuda",
+"female": 80.8,
+"male": 75.6
+},
+"AL": {
+"iso3": "ALB",
+"name": "Albania",
+"female": 81.7,
+"male": 76.8
+},
+"AM": {
+"iso3": "ARM",
+"name": "Armenia",
+"female": 80.6,
+"male": 72.9
+},
+"AO": {
+"iso3": "AGO",
+"name": "Angola",
+"female": 67.4,
+"male": 62.7
+},
+"AR": {
+"iso3": "ARG",
+"name": "Argentina",
+"female": 79.7,
+"male": 74.6
+},
+"AT": {
+"iso3": "AUT",
+"name": "Austria",
+"female": 84.0,
+"male": 79.5
+},
+"AU": {
+"iso3": "AUS",
+"name": "Australia",
+"female": 84.8,
+"male": 81.2
+},
+"AZ": {
+"iso3": "AZE",
+"name": "Azerbaijan",
+"female": 78.5,
+"male": 72.2
+},
+"BA": {
+"iso3": "BIH",
+"name": "Bosnia and Herzegovina",
+"female": 80.9,
+"male": 76.2
+},
+"BB": {
+"iso3": "BRB",
+"name": "Barbados",
+"female": 81.3,
+"male": 76.7
+},
+"BD": {
+"iso3": "BGD",
+"name": "Bangladesh",
+"female": 74.4,
+"male": 71.1
+},
+"BE": {
+"iso3": "BEL",
+"name": "Belgium",
+"female": 84.1,
+"male": 80.3
+},
+"BF": {
+"iso3": "BFA",
+"name": "Burkina Faso",
+"female": 67.0,
+"male": 61.2
+},
+"BG": {
+"iso3": "BGR",
+"name": "Bulgaria",
+"female": 79.4,
+"male": 71.9
+},
+"BH": {
+"iso3": "BHR",
+"name": "Bahrain",
+"female": 78.1,
+"male": 83.6
+},
+"BI": {
+"iso3": "BDI",
+"name": "Burundi",
+"female": 67.9,
+"male": 63.5
+},
+"BJ": {
+"iso3": "BEN",
+"name": "Benin",
+"female": 67.6,
+"male": 62.5
+},
+"BN": {
+"iso3": "BRN",
+"name": "Brunei Darussalam",
+"female": 77.8,
+"male": 74.9
+},
+"BO": {
+"iso3": "BOL",
+"name": "Bolivia",
+"female": 75.1,
+"male": 71.1
+},
+"BR": {
+"iso3": "BRA",
+"name": "Brazil",
+"female": 79.0,
+"male": 72.8
+},
+"BS": {
+"iso3": "BHS",
+"name": "Bahamas",
+"female": 77.5,
+"male": 71.7
+},
+"BT": {
+"iso3": "BTN",
+"name": "Bhutan",
+"female": 76.9,
+"male": 73.9
+},
+"BW": {
+"iso3": "BWA",
+"name": "Botswana",
+"female": 70.1,
+"male": 65.3
+},
+"BY": {
+"iso3": "BLR",
+"name": "Belarus",
+"female": 79.5,
+"male": 69.7
+},
+"BZ": {
+"iso3": "BLZ",
+"name": "Belize",
+"female": 74.4,
+"male": 69.5
+},
+"CA": {
+"iso3": "CAN",
+"name": "Canada",
+"female": 83.4,
+"male": 79.3
+},
+"CD": {
+"iso3": "COD",
+"name": "DR Congo",
+"female": 65.0,
+"male": 59.4
+},
+"CF": {
+"iso3": "CAF",
+"name": "Central African Republic",
+"female": 56.3,
+"male": 48.9
+},
+"CG": {
+"iso3": "COG",
+"name": "Congo",
+"female": 66.4,
+"male": 64.2
+},
+"CH": {
+"iso3": "CHE",
+"name": "Switzerland",
+"female": 85.4,
+"male": 82.2
+},
+"CI": {
+"iso3": "CIV",
+"name": "Côte d'Ivoire",
+"female": 68.1,
+"male": 62.8
+},
+"CL": {
+"iso3": "CHL",
+"name": "Chile",
+"female": 83.1,
+"male": 79.1
+},
+"CM": {
+"iso3": "CMR",
+"name": "Cameroon",
+"female": 66.9,
+"male": 62.3
+},
+"CN": {
+"iso3": "CHN",
+"name": "China",
+"female": 81.1,
+"male": 75.0
+},
+"CO": {
+"iso3": "COL",
+"name": "Colombia",
+"female": 81.0,
+"male": 75.4
+},
+"CR": {
+"iso3": "CRI",
+"name": "Costa Rica",
+"female": 82.8,
+"male": 76.8
+},
+"CU": {
+"iso3": "CUB",
+"name": "Cuba",
+"female": 79.8,
+"male": 74.6
+},
+"CV": {
+"iso3": "CPV",
+"name": "Cabo Verde",
+"female": 80.8,
+"male": 71.8
+},
+"CY": {
+"iso3": "CYP",
+"name": "Cyprus",
+"female": 84.0,
+"male": 80.0
+},
+"CZ": {
+"iso3": "CZE",
+"name": "Czechia",
+"female": 82.5,
+"male": 76.8
+},
+"DE": {
+"iso3": "DEU",
+"name": "Germany",
+"female": 83.2,
+"male": 78.8
+},
+"DJ": {
+"iso3": "DJI",
+"name": "Djibouti",
+"female": 68.6,
+"male": 64.9
+},
+"DK": {
+"iso3": "DNK",
+"name": "Denmark",
+"female": 83.9,
+"male": 80.4
+},
+"DO": {
+"iso3": "DOM",
+"name": "Dominican Republic",
+"female": 79.8,
+"male": 71.2
+},
+"DZ": {
+"iso3": "DZA",
+"name": "Algeria",
+"female": 79.2,
+"male": 76.4
+},
+"EC": {
+"iso3": "ECU",
+"name": "Ecuador",
+"female": 81.2,
+"male": 74.2
+},
+"EE": {
+"iso3": "EST",
+"name": "Estonia",
+"female": 83.1,
+"male": 75.0
+},
+"EG": {
+"iso3": "EGY",
+"name": "Egypt",
+"female": 74.4,
+"male": 69.6
+},
+"ER": {
+"iso3": "ERI",
+"name": "Eritrea",
+"female": 68.3,
+"male": 62.3
+},
+"ES": {
+"iso3": "ESP",
+"name": "Spain",
+"female": 85.7,
+"male": 80.8
+},
+"ET": {
+"iso3": "ETH",
+"name": "Ethiopia",
+"female": 70.6,
+"male": 66.8
+},
+"FI": {
+"iso3": "FIN",
+"name": "Finland",
+"female": 83.5,
+"male": 78.7
+},
+"FJ": {
+"iso3": "FJI",
+"name": "Fiji",
+"female": 71.0,
+"male": 66.2
+},
+"FM": {
+"iso3": "FSM",
+"name": "Micronesia",
+"female": 69.1,
+"male": 63.2
+},
+"FR": {
+"iso3": "FRA",
+"name": "France",
+"female": 85.0,
+"male": 79.9
+},
+"GA": {
+"iso3": "GAB",
+"name": "Gabon",
+"female": 71.1,
+"male": 64.4
+},
+"GB": {
+"iso3": "GBR",
+"name": "UK",
+"female": 82.6,
+"male": 78.9
+},
+"GD": {
+"iso3": "GRD",
+"name": "Grenada",
+"female": 76.4,
+"male": 70.7
+},
+"GE": {
+"iso3": "GEO",
+"name": "Georgia",
+"female": 80.0,
+"male": 69.9
+},
+"GH": {
+"iso3": "GHA",
+"name": "Ghana",
+"female": 70.5,
+"male": 65.1
+},
+"GM": {
+"iso3": "GMB",
+"name": "Gambia",
+"female": 68.9,
+"male": 64.3
+},
+"GN": {
+"iso3": "GIN",
+"name": "Guinea",
+"female": 64.1,
+"male": 61.0
+},
+"GQ": {
+"iso3": "GNQ",
+"name": "Equatorial Guinea",
+"female": 65.0,
+"male": 62.8
+},
+"GR": {
+"iso3": "GRC",
+"name": "Greece",
+"female": 85.0,
+"male": 78.9
+},
+"GT": {
+"iso3": "GTM",
+"name": "Guatemala",
+"female": 74.1,
+"male": 69.0
+},
+"GW": {
+"iso3": "GNB",
+"name": "Guinea-Bissau",
+"female": 63.8,
+"male": 58.1
+},
+"GY": {
+"iso3": "GUY",
+"name": "Guyana",
+"female": 64.7,
+"male": 56.4
+},
+"HN": {
+"iso3": "HND",
+"name": "Honduras",
+"female": 73.4,
+"male": 71.3
+},
+"HR": {
+"iso3": "HRV",
+"name": "Croatia",
+"female": 81.9,
+"male": 75.3
+},
+"HT": {
+"iso3": "HTI",
+"name": "Haiti",
+"female": 65.9,
+"male": 63.3
+},
+"HU": {
+"iso3": "HUN",
+"name": "Hungary",
+"female": 79.7,
+"male": 73.4
+},
+"ID": {
+"iso3": "IDN",
+"name": "Indonesia",
+"female": 75.8,
+"male": 69.8
+},
+"IE": {
+"iso3": "IRL",
+"name": "Ireland",
+"female": 84.0,
+"male": 80.8
+},
+"IL": {
+"iso3": "ISR",
+"name": "Israel",
+"female": 84.9,
+"male": 80.2
+},
+"IN": {
+"iso3": "IND",
+"name": "India",
+"female": 72.8,
+"male": 69.3
+},
+"IQ": {
+"iso3": "IRQ",
+"name": "Iraq",
+"female": 76.1,
+"male": 71.2
+},
+"IR": {
+"iso3": "IRN",
+"name": "Iran",
+"female": 80.1,
+"male": 75.4
+},
+"IS": {
+"iso3": "ISL",
+"name": "Iceland",
+"female": 83.3,
+"male": 80.4
+},
+"IT": {
+"iso3": "ITA",
+"name": "Italy",
+"female": 84.8,
+"male": 81.0
+},
+"JM": {
+"iso3": "JAM",
+"name": "Jamaica",
+"female": 75.1,
+"male": 70.2
+},
+"JO": {
+"iso3": "JOR",
+"name": "Jordan",
+"female": 82.0,
+"male": 79.2
+},
+"JP": {
+"iso3": "JPN",
+"name": "Japan",
+"female": 86.5,
+"male": 81.2
+},
+"KE": {
+"iso3": "KEN",
+"name": "Kenya",
+"female": 70.8,
+"male": 64.6
+},
+"KG": {
+"iso3": "KGZ",
+"name": "Kyrgyzstan",
+"female": 78.0,
+"male": 72.1
+},
+"KH": {
+"iso3": "KHM",
+"name": "Cambodia",
+"female": 73.8,
+"male": 68.4
+},
+"KI": {
+"iso3": "KIR",
+"name": "Kiribati",
+"female": 66.0,
+"male": 58.8
+},
+"KM": {
+"iso3": "COM",
+"name": "Comoros",
+"female": 71.2,
+"male": 68.1
+},
+"KP": {
+"iso3": "PRK",
+"name": "North Korea",
+"female": 75.3,
+"male": 69.1
+},
+"KR": {
+"iso3": "KOR",
+"name": "South Korea",
+"female": 86.5,
+"male": 80.6
+},
+"KW": {
+"iso3": "KWT",
+"name": "Kuwait",
+"female": 83.2,
+"male": 81.5
+},
+"KZ": {
+"iso3": "KAZ",
+"name": "Kazakhstan",
+"female": 78.8,
+"male": 70.4
+},
+"LA": {
+"iso3": "LAO",
+"name": "Laos",
+"female": 72.3,
+"male": 67.3
+},
+"LB": {
+"iso3": "LBN",
+"name": "Lebanon",
+"female": 80.9,
+"male": 76.0
+},
+"LC": {
+"iso3": "LCA",
+"name": "Saint Lucia",
+"female": 77.4,
+"male": 67.7
+},
+"LK": {
+"iso3": "LKA",
+"name": "Sri Lanka",
+"female": 79.8,
+"male": 72.5
+},
+"LR": {
+"iso3": "LBR",
+"name": "Liberia",
+"female": 64.7,
+"male": 62.1
+},
+"LS": {
+"iso3": "LSO",
+"name": "Lesotho",
+"female": 59.0,
+"male": 51.9
+},
+"LT": {
+"iso3": "LTU",
+"name": "Lithuania",
+"female": 81.5,
+"male": 72.8
+},
+"LU": {
+"iso3": "LUX",
+"name": "Luxembourg",
+"female": 85.1,
+"male": 82.0
+},
+"LV": {
+"iso3": "LVA",
+"name": "Latvia",
+"female": 80.5,
+"male": 70.8
+},
+"LY": {
+"iso3": "LBY",
+"name": "Libya",
+"female": 69.7,
+"male": 68.4
+},
+"MA": {
+"iso3": "MAR",
+"name": "Morocco",
+"female": 76.0,
+"male": 74.4
+},
+"MD": {
+"iso3": "MDA",
+"name": "Moldova",
+"female": 76.0,
+"male": 67.1
+},
+"ME": {
+"iso3": "MNE",
+"name": "Montenegro",
+"female": 78.8,
+"male": 71.7
+},
+"MG": {
+"iso3": "MDG",
+"name": "Madagascar",
+"female": 65.7,
+"male": 63.1
+},
+"MK": {
+"iso3": "MKD",
+"name": "North Macedonia",
+"female": 79.2,
+"male": 75.1
+},
+"ML": {
+"iso3": "MLI",
+"name": "Mali",
+"female": 65.5,
+"male": 63.3
+},
+"MM": {
+"iso3": "MMR",
+"name": "Myanmar",
+"female": 73.2,
+"male": 65.9
+},
+"MN": {
+"iso3": "MNG",
+"name": "Mongolia",
+"female": 78.8,
+"male": 69.3
+},
+"MR": {
+"iso3": "MRT",
+"name": "Mauritania",
+"female": 71.6,
+"male": 70.2
+},
+"MT": {
+"iso3": "MLT",
+"name": "Malta",
+"female": 84.2,
+"male": 80.7
+},
+"MU": {
+"iso3": "MUS",
+"name": "Mauritius",
+"female": 77.1,
+"male": 70.4
+},
+"MV": {
+"iso3": "MDV",
+"name": "Maldives",
+"female": 81.9,
+"male": 77.7
+},
+"MW": {
+"iso3": "MWI",
+"name": "Malawi",
+"female": 67.2,
+"male": 61.3
+},
+"MX": {
+"iso3": "MEX",
+"name": "Mexico",
+"female": 78.3,
+"male": 72.3
+},
+"MY": {
+"iso3": "MYS",
+"name": "Malaysia",
+"female": 77.2,
+"male": 72.5
+},
+"MZ": {
+"iso3": "MOZ",
+"name": "Mozambique",
+"female": 64.3,
+"male": 58.2
+},
+"NA": {
+"iso3": "NAM",
+"name": "Namibia",
+"female": 69.3,
+"male": 62.0
+},
+"NE": {
+"iso3": "NER",
+"name": "Niger",
+"female": 62.6,
+"male": 59.8
+},
+"NG": {
+"iso3": "NGA",
+"name": "Nigeria",
+"female": 64.5,
+"male": 61.4
+},
+"NI": {
+"iso3": "NIC",
+"name": "Nicaragua",
+"female": 79.9,
+"male": 74.6
+},
+"NL": {
+"iso3": "NLD",
+"name": "Netherlands",
+"female": 83.0,
+"male": 80.2
+},
+"NO": {
+"iso3": "NOR",
+"name": "Norway",
+"female": 84.1,
+"male": 81.3
+},
+"NP": {
+"iso3": "NPL",
+"name": "Nepal",
+"female": 74.0,
+"male": 70.0
+},
+"NZ": {
+"iso3": "NZL",
+"name": "New Zealand",
+"female": 82.2,
+"male": 79.3
+},
+"OM": {
+"iso3": "OMN",
+"name": "Oman",
+"female": 81.7,
+"male": 78.9
+},
+"PA": {
+"iso3": "PAN",
+"name": "Panama",
+"female": 82.1,
+"male": 76.6
+},
+"PE": {
+"iso3": "PER",
+"name": "Peru",
+"female": 80.1,
+"male": 76.7
+},
+"PG": {
+"iso3": "PNG",
+"name": "Papua New Guinea",
+"female": 69.2,
+"male": 66.4
+},
+"PH": {
+"iso3": "PHL",
+"name": "Philippines",
+"female": 74.3,
+"male": 66.8
+},
+"PK": {
+"iso3": "PAK",
+"name": "Pakistan",
+"female": 69.4,
+"male": 67.0
+},
+"PL": {
+"iso3": "POL",
+"name": "Poland",
+"female": 81.7,
+"male": 74.4
+},
+"PR": {
+"iso3": "PRI",
+"name": "Puerto Rico",
+"female": 82.9,
+"male": 76.4
+},
+"PS": {
+"iso3": "PSE",
+"name": "Palestine",
+"female": 68.4,
+"male": 59.7
+},
+"PT": {
+"iso3": "PRT",
+"name": "Portugal",
+"female": 84.6,
+"male": 79.0
+},
+"PY": {
+"iso3": "PRY",
+"name": "Paraguay",
+"female": 76.7,
+"male": 70.1
+},
+"QA": {
+"iso3": "QAT",
+"name": "Qatar",
+"female": 81.2,
+"male": 80.7
+},
+"RO": {
+"iso3": "ROU",
+"name": "Romania",
+"female": 80.0,
+"male": 72.5
+},
+"RS": {
+"iso3": "SRB",
+"name": "Serbia",
+"female": 78.5,
+"male": 73.7
+},
+"RU": {
+"iso3": "RUS",
+"name": "Russia",
+"female": 78.7,
+"male": 66.3
+},
+"RW": {
+"iso3": "RWA",
+"name": "Rwanda",
+"female": 71.1,
+"male": 66.8
+},
+"SA": {
+"iso3": "SAU",
+"name": "Saudi Arabia",
+"female": 79.7,
+"male": 78.2
+},
+"SB": {
+"iso3": "SLB",
+"name": "Solomon Islands",
+"female": 68.0,
+"male": 62.7
+},
+"SC": {
+"iso3": "SYC",
+"name": "Seychelles",
+"female": 79.5,
+"male": 72.4
+},
+"SD": {
+"iso3": "SDN",
+"name": "Sudan",
+"female": 69.4,
+"male": 65.5
+},
+"SE": {
+"iso3": "SWE",
+"name": "Sweden",
+"female": 84.4,
+"male": 81.4
+},
+"SG": {
+"iso3": "SGP",
+"name": "Singapore",
+"female": 85.7,
+"male": 81.5
+},
+"SI": {
+"iso3": "SVN",
+"name": "Slovenia",
+"female": 84.2,
+"male": 78.7
+},
+"SK": {
+"iso3": "SVK",
+"name": "Slovakia",
+"female": 81.2,
+"male": 74.7
+},
+"SL": {
+"iso3": "SLE",
+"name": "Sierra Leone",
+"female": 63.5,
+"male": 61.2
+},
+"SN": {
+"iso3": "SEN",
+"name": "Senegal",
+"female": 70.5,
+"male": 66.7
+},
+"SO": {
+"iso3": "SOM",
+"name": "Somalia",
+"female": 58.7,
+"male": 52.7
+},
+"SR": {
+"iso3": "SUR",
+"name": "Suriname",
+"female": 74.4,
+"male": 68.9
+},
+"SS": {
+"iso3": "SSD",
+"name": "South Sudan",
+"female": 64.0,
+"male": 59.3
+},
+"ST": {
+"iso3": "STP",
+"name": "Sao Tome and Principe",
+"female": 74.3,
+"male": 71.6
+},
+"SV": {
+"iso3": "SLV",
+"name": "El Salvador",
+"female": 78.1,
+"male": 68.2
+},
+"SY": {
+"iso3": "SYR",
+"name": "Syria",
+"female": 76.2,
+"male": 71.0
+},
+"SZ": {
+"iso3": "SWZ",
+"name": "Eswatini",
+"female": 61.9,
+"male": 56.2
+},
+"TD": {
+"iso3": "TCD",
+"name": "Chad",
+"female": 63.1,
+"male": 59.3
+},
+"TG": {
+"iso3": "TGO",
+"name": "Togo",
+"female": 67.5,
+"male": 61.8
+},
+"TH": {
+"iso3": "THA",
+"name": "Thailand",
+"female": 81.8,
+"male": 74.5
+},
+"TJ": {
+"iso3": "TJK",
+"name": "Tajikistan",
+"female": 76.3,
+"male": 73.0
+},
+"TL": {
+"iso3": "TLS",
+"name": "Timor-Leste",
+"female": 71.1,
+"male": 67.7
+},
+"TM": {
+"iso3": "TKM",
+"name": "Turkmenistan",
+"female": 73.0,
+"male": 65.2
+},
+"TN": {
+"iso3": "TUN",
+"name": "Tunisia",
+"female": 80.1,
+"male": 75.4
+},
+"TO": {
+"iso3": "TON",
+"name": "Tonga",
+"female": 75.1,
+"male": 70.7
+},
+"TR": {
+"iso3": "TUR",
+"name": "Türkiye",
+"female": 77.9,
+"male": 74.5
+},
+"TT": {
+"iso3": "TTO",
+"name": "Trinidad and Tobago",
+"female": 74.5,
+"male": 65.9
+},
+"TZ": {
+"iso3": "TZA",
+"name": "Tanzania",
+"female": 70.1,
+"male": 66.3
+},
+"UA": {
+"iso3": "UKR",
+"name": "Ukraine",
+"female": 77.8,
+"male": 65.5
+},
+"UG": {
+"iso3": "UGA",
+"name": "Uganda",
+"female": 69.8,
+"male": 63.7
+},
+"US": {
+"iso3": "USA",
+"name": "USA",
+"female": 80.9,
+"male": 76.2
+},
+"UY": {
+"iso3": "URY",
+"name": "Uruguay",
+"female": 80.4,
+"male": 73.6
+},
+"UZ": {
+"iso3": "UZB",
+"name": "Uzbekistan",
+"female": 76.0,
+"male": 71.9
+},
+"VC": {
+"iso3": "VCT",
+"name": "Saint Vincent and the Grenadines",
+"female": 75.1,
+"male": 68.4
+},
+"VE": {
+"iso3": "VEN",
+"name": "Venezuela",
+"female": 76.4,
+"male": 68.3
+},
+"VN": {
+"iso3": "VNM",
+"name": "Vietnam",
+"female": 78.5,
+"male": 70.1
+},
+"VU": {
+"iso3": "VUT",
+"name": "Vanuatu",
+"female": 70.9,
+"male": 64.0
+},
+"WS": {
+"iso3": "WSM",
+"name": "Samoa",
+"female": 75.9,
+"male": 71.2
+},
+"YE": {
+"iso3": "YEM",
+"name": "Yemen",
+"female": 71.0,
+"male": 66.3
+},
+"ZA": {
+"iso3": "ZAF",
+"name": "South Africa",
+"female": 70.1,
+"male": 62.0
+},
+"ZM": {
+"iso3": "ZMB",
+"name": "Zambia",
+"female": 67.7,
+"male": 62.7
+},
+"ZW": {
+"iso3": "ZWE",
+"name": "Zimbabwe",
+"female": 63.1,
+"male": 57.4
+}
+}
+}

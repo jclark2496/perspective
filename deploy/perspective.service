@@ -1,0 +1,27 @@
+# Installed once; GitHub Actions only restarts this service.
+[Unit]
+Description=Perspective web app (perspective.sandalsrocks.com)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=perspective
+WorkingDirectory=/opt/perspective/current
+# Secrets live here, not in the repo (chmod 600, owned by root or the service user)
+EnvironmentFile=/etc/perspective.env
+Environment=NODE_ENV=production
+Environment=HOST=127.0.0.1
+Environment=PORT=8791
+Environment=CACHE_DIR=/var/cache/perspective
+CacheDirectory=perspective
+ExecStart=/usr/bin/node /opt/perspective/current/server.js
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
